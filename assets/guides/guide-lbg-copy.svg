@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Hướng dẫn sao chép Lịch báo giảng từ tuần mẫu sang tuần mới">
+  <rect width="640" height="420" rx="8" fill="#F4F7F6"/>
+  <!-- Step 1 Card: Source Week -->
+  <rect x="20" y="24" width="276" height="252" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="20" y="24" width="276" height="38" rx="6" fill="#0F766E"/>
+  <text x="36" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">1. Đang mở Tuần mẫu (đã làm)</text>
+  <rect x="36" y="76" width="244" height="72" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="48" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Thứ 2 · T1 · 10A1 · Tiếng Anh</text>
+  <text x="48" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Thứ 3 · T2 · 10A2 · Tiếng Anh</text>
+  <text x="48" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">... (đầy đủ Môn, Lớp, Bài dạy)</text>
+  <rect x="36" y="164" width="244" height="44" rx="6" fill="#0F766E"/>
+  <text x="158" y="191" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Bước 1: Lấy dữ liệu tuần này</text>
+  <rect x="36" y="220" width="244" height="40" rx="6" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1.5"/>
+  <text x="158" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0C4A6E">✓ Đã nhớ tạm 16 tiết trên máy</text>
+
+  <!-- Arrow between weeks -->
+  <path d="M302 150 L338 150" stroke="#C2410C" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="346,150 332,140 332,160" fill="#C2410C"/>
+  <rect x="282" y="102" width="76" height="32" rx="4" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.5"/>
+  <text x="320" y="122" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#9A3412">Đổi tuần</text>
+
+  <!-- Step 2 Card: Target Week -->
+  <rect x="344" y="24" width="276" height="252" rx="8" fill="#FFFFFF" stroke="#C2410C" stroke-width="2"/>
+  <rect x="344" y="24" width="276" height="38" rx="6" fill="#C2410C"/>
+  <text x="360" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">2. Chuyển sang Tuần mới (trống)</text>
+  <rect x="360" y="76" width="244" height="40" rx="6" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1.5"/>
+  <text x="482" y="100" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0C4A6E">Đã lưu tuần mẫu: 16 tiết</text>
+  <rect x="360" y="128" width="244" height="44" rx="6" fill="#C2410C"/>
+  <text x="482" y="155" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Bước 2: Điền vào tuần đang mở</text>
+  <rect x="360" y="186" width="244" height="74" rx="6" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.5"/>
+  <text x="374" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#14532D">✓ Đã điền tự động sang tuần mới:</text>
+  <text x="374" y="230" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#14532D">• Kiểu dạy, Môn, Lớp, Bài dạy</text>
+  <text x="374" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#14532D">• Giữ nguyên PPCT để đối chiếu</text>
+
+  <!-- Step 3 Bottom Bar -->
+  <rect x="20" y="296" width="600" height="100" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="52" cy="346" r="18" fill="#0369A1"/>
+  <text x="52" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="84" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">Kiểm tra lại các dòng vừa điền rồi bấm nút Ghi / Lưu của trường</text>
+  <text x="84" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Nếu số dòng 2 tuần khác nhau, công cụ sẽ tự dừng để bảo vệ dữ liệu của Thầy/Cô.</text>
+  <text x="84" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E">Mẹo: Dữ liệu tuần mẫu được lưu sẵn, có thể dùng điền tiếp cho nhiều tuần sau.</text>
+</svg>

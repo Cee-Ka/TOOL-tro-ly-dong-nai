@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Hướng dẫn nhập Thời khóa biểu từ file Email .eml">
+  <rect width="640" height="420" rx="8" fill="#F4F7F6"/>
+  <!-- Step 1: EML File -->
+  <rect x="20" y="24" width="184" height="234" rx="8" fill="#FFFFFF" stroke="#0369A1" stroke-width="2"/>
+  <rect x="20" y="24" width="184" height="36" rx="6" fill="#0369A1"/>
+  <text x="112" y="47" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">1. Chọn file .eml</text>
+  <rect x="52" y="78" width="120" height="76" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="2"/>
+  <polyline points="52,82 112,122 172,82" fill="none" stroke="#0369A1" stroke-width="2.5"/>
+  <rect x="74" y="128" width="76" height="22" rx="4" fill="#0369A1"/>
+  <text x="112" y="143" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">TKB.eml</text>
+  <text x="112" y="182" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Kéo thả hoặc bấm</text>
+  <text x="112" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">chọn file email TKB</text>
+  <text x="112" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">(Tự động đọc ngay)</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M210 140 L226 140" stroke="#0F766E" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="232,140 222,133 222,147" fill="#0F766E"/>
+
+  <!-- Step 2: Preview -->
+  <rect x="234" y="24" width="186" height="234" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="234" y="24" width="186" height="36" rx="6" fill="#0F766E"/>
+  <text x="327" y="47" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">2. Xem trước danh sách</text>
+  <rect x="246" y="74" width="162" height="120" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="256" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#0F766E">Đã đọc: 18 tiết</text>
+  <rect x="254" y="104" width="146" height="24" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="262" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0F172A">T2 Sáng T1 · 10/1 Tiếng Anh</text>
+  <rect x="254" y="132" width="146" height="24" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="262" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0F172A">T3 Sáng T2 · 11/2 Ngữ văn</text>
+  <rect x="254" y="160" width="146" height="24" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="262" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0F172A">T4 Chiều T1 · 10/3 GDTC</text>
+  <rect x="246" y="204" width="162" height="38" rx="6" fill="#C2410C"/>
+  <text x="327" y="227" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">Điền TKB vào Lịch báo giảng</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M426 140 L442 140" stroke="#C2410C" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="448,140 438,133 438,147" fill="#C2410C"/>
+
+  <!-- Step 3: Result on School Grid -->
+  <rect x="450" y="24" width="170" height="234" rx="8" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+  <rect x="450" y="24" width="170" height="36" rx="6" fill="#15803D"/>
+  <text x="535" y="47" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">3. Tự động điền đúng ô</text>
+  <rect x="462" y="76" width="146" height="90" rx="6" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.5"/>
+  <text x="472" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#14532D">✓ Thành công: 18</text>
+  <text x="472" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#14532D">• Đúng Thứ, Buổi, Tiết</text>
+  <text x="472" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#14532D">• Tự chọn Môn &amp; Lớp</text>
+  <text x="472" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#14532D">• Không ghi đè ô cũ</text>
+  <rect x="462" y="180" width="146" height="62" rx="6" fill="#FFEDD5" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="472" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#9A3412">Đối chiếu lại bảng</text>
+  <text x="472" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9A3412">rồi bấm Ghi / Lưu</text>
+  <text x="472" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9A3412">trên web trường.</text>
+
+  <!-- Bottom Smart Recognition Banner -->
+  <rect x="20" y="278" width="600" height="118" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="38" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Tự động chuẩn hóa tên môn viết tắt trong email TKB:</text>
+  <rect x="38" y="324" width="176" height="48" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="126" y="353" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#115E59">T. Anh → Tiếng Anh</text>
+  <rect x="232" y="324" width="176" height="48" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="320" y="353" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#115E59">N.văn → Ngữ văn</text>
+  <rect x="426" y="324" width="176" height="48" rx="6" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+  <text x="514" y="353" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#0C4A6E">GDTC &amp; mọi môn khác</text>
+</svg>

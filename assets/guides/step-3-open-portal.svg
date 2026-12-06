@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Bước 3: Mở trang trường truong.dongnai.edu.vn rồi bấm vào nút Trợ lý Đồng Nai trên thanh Dấu trang">
+  <rect width="640" height="400" rx="8" fill="#F4F7F6"/>
+  <rect x="24" y="20" width="592" height="360" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M24 28a8 8 0 0 1 8-8h576a8 8 0 0 1 8 8v34H24V28z" fill="#E2E8F0"/>
+  <circle cx="46" cy="41" r="6" fill="#EF4444"/>
+  <circle cx="66" cy="41" r="6" fill="#F59E0B"/>
+  <circle cx="86" cy="41" r="6" fill="#22C55E"/>
+  <!-- Address bar with school URL -->
+  <rect x="24" y="62" width="592" height="40" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="86" y="70" width="504" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="104" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E">https://truong.dongnai.edu.vn/...</text>
+  <!-- Bookmarks bar with saved bookmark -->
+  <rect x="24" y="102" width="592" height="42" fill="#E6EFEF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="40" y="109" width="166" height="28" rx="14" fill="#C2410C" stroke="#9A3412" stroke-width="2"/>
+  <text x="123" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#FFFFFF">★ Trợ lý Đồng Nai</text>
+  <!-- Click callout -->
+  <polygon points="154,142 154,168 162,161 169,173 174,170 167,158 176,158" fill="#0F172A" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="40" y="160" width="178" height="32" rx="6" fill="#0F172A"/>
+  <text x="129" y="180" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1. Bấm vào đây khi cần dùng</text>
+  <!-- Mock School Table -->
+  <rect x="42" y="210" width="330" height="150" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="42" y="210" width="330" height="30" rx="4" fill="#0369A1"/>
+  <text x="58" y="230" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Trang Sổ đầu bài / Lịch báo giảng</text>
+  <line x1="42" y1="270" x2="372" y2="270" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="42" y1="300" x2="372" y2="300" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="42" y1="330" x2="372" y2="330" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Floating Assistant Panel Appears -->
+  <rect x="394" y="158" width="206" height="206" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.5"/>
+  <path d="M394 166a8 8 0 0 1 8-8h190a8 8 0 0 1 8 8v28H394v-28z" fill="#0F766E"/>
+  <text x="410" y="177" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">Trợ lý Đồng Nai</text>
+  <rect x="408" y="204" width="178" height="24" rx="4" fill="#CCFBF1"/>
+  <text x="497" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#115E59">✓ Tự nhận diện trang</text>
+  <rect x="408" y="242" width="178" height="36" rx="6" fill="#0F766E"/>
+  <text x="497" y="264" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">Điền tự động ngay</text>
+  <rect x="408" y="290" width="178" height="58" rx="6" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.5"/>
+  <text x="420" y="314" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#14532D">2. Bảng trợ lý hiện ra</text>
+  <text x="420" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#14532D">sẵn sàng giúp Thầy/Cô!</text>
+</svg>

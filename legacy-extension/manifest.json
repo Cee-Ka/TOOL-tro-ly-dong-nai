@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Trợ lý Đồng Nai – Sổ đầu bài & Lịch báo giảng",
+  "version": "2.4.4",
+  "description": "Khôi phục cách xác định dòng và chọn lớp của add-in cũ; nhập TKB từ email .eml; nhận diện T. Anh và N.văn; sửa lỗi truyền đối số executeScript.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://truong.dongnai.edu.vn/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Trợ lý Đồng Nai",
+    "default_popup": "popup.html"
+  }
+}
