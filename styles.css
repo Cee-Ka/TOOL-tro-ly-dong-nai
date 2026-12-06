@@ -447,7 +447,12 @@ code {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: 20px;
-  align-items: center;
+  align-items: start;
+}
+
+.guide-media-stack {
+  display: grid;
+  gap: 12px;
 }
 
 .guide-media {
@@ -455,6 +460,13 @@ code {
   border: 1px solid var(--border);
   border-radius: 4px;
   padding: 10px;
+}
+
+.guide-caption {
+  margin: 8px 2px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
 }
 
 .guide-steps {
