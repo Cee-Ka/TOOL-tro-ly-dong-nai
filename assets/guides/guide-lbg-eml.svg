@@ -3,14 +3,14 @@
   <!-- Step 1 -->
   <rect x="20" y="24" width="184" height="234" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
   <rect x="20" y="24" width="184" height="36" rx="4" fill="#111827"/>
-  <text x="112" y="47" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1. Chọn file .eml</text>
+  <text x="112" y="47" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1. Chọn file .eml</text>
   <rect x="52" y="78" width="120" height="76" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5"/>
   <polyline points="52,82 112,122 172,82" fill="none" stroke="#1D4ED8" stroke-width="2"/>
   <rect x="74" y="128" width="76" height="22" rx="4" fill="#1D4ED8"/>
-  <text x="112" y="143" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">TKB.eml</text>
-  <text x="112" y="182" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">Kéo thả hoặc bấm</text>
-  <text x="112" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">chọn file email TKB</text>
-  <text x="112" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">(Tự đọc danh sách ngay)</text>
+  <text x="112" y="143" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">TKB.eml</text>
+  <text x="112" y="182" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">Kéo thả hoặc bấm</text>
+  <text x="112" y="200" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">chọn file email TKB</text>
+  <text x="112" y="226" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#4B5563">(Tự đọc danh sách ngay)</text>
 
   <path d="M210 140 L226 140" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round"/>
   <polygon points="232,140 222,134 222,146" fill="#1D4ED8"/>
@@ -18,17 +18,17 @@
   <!-- Step 2 -->
   <rect x="234" y="24" width="186" height="234" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
   <rect x="234" y="24" width="186" height="36" rx="4" fill="#1D4ED8"/>
-  <text x="327" y="47" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2. Xem trước danh sách</text>
+  <text x="327" y="47" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2. Xem trước danh sách</text>
   <rect x="246" y="74" width="162" height="120" rx="4" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1"/>
-  <text x="256" y="94" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D4ED8">Đã đọc: 18 tiết</text>
+  <text x="256" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D4ED8">Đã đọc: 18 tiết</text>
   <rect x="254" y="104" width="146" height="24" rx="4" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
-  <text x="262" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#111827">T2 Sáng T1 · 10/1 Tiếng Anh</text>
+  <text x="262" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#111827">T2 Sáng T1 · 10/1 Tiếng Anh</text>
   <rect x="254" y="132" width="146" height="24" rx="4" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
-  <text x="262" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#111827">T3 Sáng T2 · 11/2 Ngữ văn</text>
+  <text x="262" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#111827">T3 Sáng T2 · 11/2 Ngữ văn</text>
   <rect x="254" y="160" width="146" height="24" rx="4" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
-  <text x="262" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#111827">T4 Chiều T1 · 10/3 GDTC</text>
+  <text x="262" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#111827">T4 Chiều T1 · 10/3 GDTC</text>
   <rect x="246" y="204" width="162" height="38" rx="4" fill="#1D4ED8"/>
-  <text x="327" y="227" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Điền TKB vào Lịch báo giảng</text>
+  <text x="327" y="227" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Điền TKB vào Lịch báo giảng</text>
 
   <path d="M426 140 L442 140" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round"/>
   <polygon points="448,140 438,134 438,146" fill="#1D4ED8"/>
@@ -36,24 +36,24 @@
   <!-- Step 3 -->
   <rect x="450" y="24" width="170" height="234" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
   <rect x="450" y="24" width="170" height="36" rx="4" fill="#047857"/>
-  <text x="535" y="47" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3. Điền đúng từng ô</text>
+  <text x="535" y="47" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3. Điền đúng từng ô</text>
   <rect x="462" y="76" width="146" height="90" rx="4" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
-  <text x="472" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#065F46">✓ Thành công: 18</text>
-  <text x="472" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#065F46">• Đúng Thứ, Buổi, Tiết</text>
-  <text x="472" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#065F46">• Tự chọn Môn &amp; Lớp</text>
-  <text x="472" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#065F46">• Không ghi đè ô cũ</text>
+  <text x="472" y="98" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#065F46">✓ Thành công: 18</text>
+  <text x="472" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#065F46">• Đúng Thứ, Buổi, Tiết</text>
+  <text x="472" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#065F46">• Tự chọn Môn &amp; Lớp</text>
+  <text x="472" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#065F46">• Không ghi đè ô cũ</text>
   <rect x="462" y="180" width="146" height="62" rx="4" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
-  <text x="472" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#78350F">Đối chiếu lại bảng</text>
-  <text x="472" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#78350F">rồi bấm Ghi / Lưu</text>
-  <text x="472" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#78350F">trên web trường.</text>
+  <text x="472" y="202" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#78350F">Đối chiếu lại bảng</text>
+  <text x="472" y="220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#78350F">rồi bấm Ghi / Lưu</text>
+  <text x="472" y="236" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#78350F">trên web trường.</text>
 
   <!-- Bottom -->
   <rect x="20" y="278" width="600" height="118" rx="6" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
-  <text x="38" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#111827">Tự động chuẩn hóa tên môn viết tắt trong email TKB:</text>
+  <text x="38" y="308" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#111827">Tự động chuẩn hóa tên môn viết tắt trong email TKB:</text>
   <rect x="38" y="324" width="176" height="48" rx="4" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
-  <text x="126" y="353" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">T. Anh → Tiếng Anh</text>
+  <text x="126" y="353" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">T. Anh → Tiếng Anh</text>
   <rect x="232" y="324" width="176" height="48" rx="4" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
-  <text x="320" y="353" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">N.văn → Ngữ văn</text>
+  <text x="320" y="353" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">N.văn → Ngữ văn</text>
   <rect x="426" y="324" width="176" height="48" rx="4" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"/>
-  <text x="514" y="353" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827">GDTC &amp; mọi môn khác</text>
+  <text x="514" y="353" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827">GDTC &amp; mọi môn khác</text>
 </svg>

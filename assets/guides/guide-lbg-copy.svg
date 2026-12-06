@@ -3,39 +3,39 @@
   <!-- Step 1 -->
   <rect x="20" y="24" width="276" height="252" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
   <rect x="20" y="24" width="276" height="36" rx="4" fill="#111827"/>
-  <text x="34" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1. Đang mở Tuần mẫu (đã làm)</text>
+  <text x="34" y="47" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1. Đang mở Tuần mẫu (đã làm)</text>
   <rect x="36" y="76" width="244" height="72" rx="4" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1"/>
-  <text x="48" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">Thứ 2 · T1 · 10A1 · Tiếng Anh</text>
-  <text x="48" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">Thứ 3 · T2 · 10A2 · Tiếng Anh</text>
-  <text x="48" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#4B5563">... (đầy đủ Môn, Lớp, Bài dạy)</text>
+  <text x="48" y="98" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">Thứ 2 · T1 · 10A1 · Tiếng Anh</text>
+  <text x="48" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="600" fill="#111827">Thứ 3 · T2 · 10A2 · Tiếng Anh</text>
+  <text x="48" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#4B5563">... (đầy đủ Môn, Lớp, Bài dạy)</text>
   <rect x="36" y="164" width="244" height="42" rx="4" fill="#1D4ED8"/>
-  <text x="158" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bước 1: Lấy dữ liệu tuần này</text>
+  <text x="158" y="190" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bước 1: Lấy dữ liệu tuần này</text>
   <rect x="36" y="218" width="244" height="40" rx="4" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
-  <text x="158" y="243" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E3A8A">Đã nhớ tạm 16 tiết trên trình duyệt</text>
+  <text x="158" y="243" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E3A8A">Đã nhớ tạm 16 tiết trên trình duyệt</text>
 
   <path d="M302 150 L338 150" stroke="#1D4ED8" stroke-width="3.5" stroke-linecap="round"/>
   <polygon points="346,150 332,141 332,159" fill="#1D4ED8"/>
   <rect x="282" y="102" width="76" height="30" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1"/>
-  <text x="320" y="121" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D4ED8">Đổi tuần</text>
+  <text x="320" y="121" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#1D4ED8">Đổi tuần</text>
 
   <!-- Step 2 -->
   <rect x="344" y="24" width="276" height="252" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
   <rect x="344" y="24" width="276" height="36" rx="4" fill="#1D4ED8"/>
-  <text x="358" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2. Chuyển sang Tuần mới (trống)</text>
+  <text x="358" y="47" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2. Chuyển sang Tuần mới (trống)</text>
   <rect x="360" y="76" width="244" height="38" rx="4" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
-  <text x="482" y="100" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E3A8A">Đã lưu tuần mẫu: 16 tiết</text>
+  <text x="482" y="100" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#1E3A8A">Đã lưu tuần mẫu: 16 tiết</text>
   <rect x="360" y="128" width="244" height="42" rx="4" fill="#1D4ED8"/>
-  <text x="482" y="154" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bước 2: Điền vào tuần đang mở</text>
+  <text x="482" y="154" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bước 2: Điền vào tuần đang mở</text>
   <rect x="360" y="186" width="244" height="72" rx="4" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
-  <text x="374" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#065F46">✓ Đã điền tự động sang tuần mới:</text>
-  <text x="374" y="230" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#065F46">• Kiểu dạy, Môn, Lớp, Bài dạy</text>
-  <text x="374" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#065F46">• Giữ nguyên PPCT để đối chiếu</text>
+  <text x="374" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#065F46">✓ Đã điền tự động sang tuần mới:</text>
+  <text x="374" y="230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#065F46">• Kiểu dạy, Môn, Lớp, Bài dạy</text>
+  <text x="374" y="248" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#065F46">• Giữ nguyên PPCT để đối chiếu</text>
 
   <!-- Step 3 -->
   <rect x="20" y="296" width="600" height="100" rx="6" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
   <circle cx="52" cy="346" r="16" fill="#111827"/>
-  <text x="52" y="351" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
-  <text x="82" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#111827">Kiểm tra lại các dòng vừa điền rồi bấm nút Ghi / Lưu của trường</text>
-  <text x="82" y="358" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#4B5563">Nếu số dòng 2 tuần khác nhau, công cụ sẽ tự dừng để tránh điền nhầm dòng.</text>
-  <text x="82" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1D4ED8">Dữ liệu tuần mẫu được giữ lại để Thầy/Cô có thể điền tiếp cho các tuần sau.</text>
+  <text x="52" y="351" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="82" y="334" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#111827">Kiểm tra lại các dòng vừa điền rồi bấm nút Ghi / Lưu của trường</text>
+  <text x="82" y="358" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#4B5563">Nếu số dòng 2 tuần khác nhau, công cụ sẽ tự dừng để tránh điền nhầm dòng.</text>
+  <text x="82" y="378" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1D4ED8">Dữ liệu tuần mẫu được giữ lại để Thầy/Cô có thể điền tiếp cho các tuần sau.</text>
 </svg>

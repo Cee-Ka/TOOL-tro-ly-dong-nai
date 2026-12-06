@@ -734,7 +734,7 @@
   var shadow = host.attachShadow({ mode: 'open' });
 
   var css = [
-    ':host { all: initial; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: #111827; }',
+    ':host { all: initial; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #111827; }',
     '*, *::before, *::after { box-sizing: border-box; }',
     '.panel { width: min(400px, calc(100vw - 24px)); max-height: calc(100vh - 32px); background: #ffffff; border: 1px solid #9ca3af; border-radius: 6px; display: flex; flex-direction: column; overflow: hidden; }',
     '.panel.minimized { width: auto; }',

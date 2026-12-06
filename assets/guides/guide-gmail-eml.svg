@@ -9,20 +9,20 @@
   <line x1="20" y1="66" x2="620" y2="66" stroke="#E5E7EB" stroke-width="1.5"/>
   <rect x="36" y="30" width="28" height="22" rx="3" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
   <polyline points="37,32 50,43 63,32" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="74" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">Gmail</text>
+  <text x="74" y="47" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">Gmail</text>
   <rect x="148" y="28" width="330" height="28" rx="14" fill="#EFF3F8" stroke="#D1D5DB" stroke-width="1"/>
   <circle cx="166" cy="42" r="5" fill="none" stroke="#6B7280" stroke-width="1.6"/>
   <line x1="170" y1="46" x2="174" y2="50" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="182" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">Tìm kiếm thư Thời khóa biểu</text>
+  <text x="182" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#6B7280">Tìm kiếm thư Thời khóa biểu</text>
 
   <!-- Email Subject (plenty of clearance from callout) -->
-  <text x="40" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#111827">Thời khóa biểu mới (áp dụng từ ...)</text>
+  <text x="40" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="800" fill="#111827">Thời khóa biểu mới (áp dụng từ ...)</text>
 
   <!-- Sender Row -->
   <circle cx="54" cy="130" r="16" fill="#1D4ED8"/>
-  <text x="54" y="135" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">NT</text>
-  <text x="80" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827">Nhà trường / Giáo vụ</text>
-  <text x="80" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#6B7280">tới tôi</text>
+  <text x="54" y="135" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">NT</text>
+  <text x="80" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827">Nhà trường / Giáo vụ</text>
+  <text x="80" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#6B7280">tới tôi</text>
 
   <!-- Right Action Icons -->
   <polygon points="484,120 487,126 494,127 489,132 490,138 484,135 478,138 479,132 474,127 481,126" fill="none" stroke="#6B7280" stroke-width="1.5"/>
@@ -34,59 +34,59 @@
 
   <!-- Callout 1: Click 3 dots -->
   <rect x="424" y="76" width="156" height="28" rx="4" fill="#111827"/>
-  <text x="502" y="94" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Bấm dấu 3 chấm (⋮)</text>
+  <text x="502" y="94" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Bấm dấu 3 chấm (⋮)</text>
   <circle cx="585" cy="112" r="12" fill="#111827"/>
-  <text x="585" y="116.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="585" y="116.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
 
   <!-- Email Body Preview (Aligned Columns) -->
   <rect x="40" y="164" width="294" height="162" rx="4" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1"/>
-  <text x="54" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#374151">Bảng Thời khóa biểu</text>
+  <text x="54" y="186" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#374151">Bảng Thời khóa biểu</text>
   <!-- Table Header -->
   <rect x="54" y="198" width="266" height="24" fill="#E5E7EB"/>
-  <text x="64" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#111827">Tiết</text>
-  <text x="104" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#111827">Thứ 2</text>
-  <text x="180" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#111827">Thứ 3</text>
-  <text x="256" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#111827">Thứ 4</text>
+  <text x="64" y="214" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#111827">Tiết</text>
+  <text x="104" y="214" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#111827">Thứ 2</text>
+  <text x="180" y="214" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#111827">Thứ 3</text>
+  <text x="256" y="214" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#111827">Thứ 4</text>
   <!-- Row 1 -->
   <rect x="54" y="222" width="266" height="26" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
-  <text x="68" y="239" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">1</text>
-  <text x="104" y="239" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/1-T.Anh</text>
-  <text x="180" y="239" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/2-T.Anh</text>
-  <text x="266" y="239" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#9CA3AF">—</text>
+  <text x="68" y="239" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">1</text>
+  <text x="104" y="239" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/1-T.Anh</text>
+  <text x="180" y="239" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/2-T.Anh</text>
+  <text x="266" y="239" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#9CA3AF">—</text>
   <!-- Row 2 -->
   <rect x="54" y="248" width="266" height="26" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
-  <text x="68" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">2</text>
-  <text x="104" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/3-N.văn</text>
-  <text x="190" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#9CA3AF">—</text>
-  <text x="256" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/1-T.Anh</text>
+  <text x="68" y="265" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">2</text>
+  <text x="104" y="265" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/3-N.văn</text>
+  <text x="190" y="265" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#9CA3AF">—</text>
+  <text x="256" y="265" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/1-T.Anh</text>
   <!-- Row 3 -->
   <rect x="54" y="274" width="266" height="26" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
-  <text x="68" y="291" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">3</text>
-  <text x="114" y="291" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#9CA3AF">—</text>
-  <text x="180" y="291" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#4B5563">11/1-GDTC</text>
-  <text x="256" y="291" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/2-T.Anh</text>
+  <text x="68" y="291" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="600" fill="#111827">3</text>
+  <text x="114" y="291" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#9CA3AF">—</text>
+  <text x="180" y="291" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#4B5563">11/1-GDTC</text>
+  <text x="256" y="291" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#4B5563">10/2-T.Anh</text>
 
   <!-- Dropdown Menu -->
   <rect x="356" y="152" width="246" height="176" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
-  <text x="374" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#4B5563">Trả lời</text>
-  <text x="374" y="200" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#4B5563">Chuyển tiếp</text>
-  <text x="374" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#4B5563">In</text>
+  <text x="374" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#4B5563">Trả lời</text>
+  <text x="374" y="200" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#4B5563">Chuyển tiếp</text>
+  <text x="374" y="224" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#4B5563">In</text>
   <line x1="356" y1="236" x2="602" y2="236" stroke="#E5E7EB" stroke-width="1"/>
 
   <rect x="362" y="242" width="234" height="46" rx="4" fill="#1D4ED8"/>
   <path d="M380 258v9m0 0l-4-4m4 4l4-4M374 271h12" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="396" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Tải thư xuống</text>
-  <text x="396" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#DBEAFE">(Tiếng Anh: Download message)</text>
+  <text x="396" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Tải thư xuống</text>
+  <text x="396" y="279" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#DBEAFE">(Tiếng Anh: Download message)</text>
   <circle cx="356" cy="265" r="12" fill="#111827"/>
-  <text x="356" y="269.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="356" y="269.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
 
-  <text x="374" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">Hiển thị thư gốc</text>
+  <text x="374" y="310" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#6B7280">Hiển thị thư gốc</text>
 
   <!-- Step 3 Bottom Bar -->
   <rect x="20" y="358" width="600" height="48" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
   <circle cx="44" cy="382" r="12" fill="#047857"/>
-  <text x="44" y="386.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="44" y="386.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
   <rect x="66" y="369" width="136" height="26" rx="4" fill="#FFFFFF" stroke="#047857" stroke-width="1.5"/>
-  <text x="134" y="386" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#065F46">Thoi_khoa_bieu.eml</text>
-  <text x="214" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#065F46">Đã lưu vào thư mục Downloads (Tải xuống)</text>
+  <text x="134" y="386" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#065F46">Thoi_khoa_bieu.eml</text>
+  <text x="214" y="386" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#065F46">Đã lưu vào thư mục Downloads (Tải xuống)</text>
 </svg>
